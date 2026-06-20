@@ -1,0 +1,21 @@
+# Závislosti
+node_modules/
+
+# Build výstupy
+dist/
+dist-ssr/
+
+# Lokální env soubory
+.env
+.env.local
+.env.*.local
+
+# Logy
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
